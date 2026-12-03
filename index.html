@@ -1,13 +1,10 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
-
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <meta
         name="description"
@@ -24,1414 +21,1257 @@
     <link rel="stylesheet" href="style.css">
 </head>
 
-
 <body>
 
+    <!-- =====================================
+         SIDEBAR
+    ====================================== -->
 
-<!-- =========================================
-     SIDEBAR
-========================================= -->
+    <aside class="sidebar">
 
-<aside class="sidebar">
-
-    <a
-        href="#home"
-        class="sidebar-logo"
-        data-page="home"
-    >
-        <span>SM</span>
-        <small>soraya</small>
-    </a>
-
-
-    <nav class="sidebar-nav">
-
-        <a
-            href="#home"
-            data-page="home"
-            class="active"
-            aria-label="Home"
-        >
-            <i class="fa-solid fa-house"></i>
-            <span>Home</span>
+        <a href="#home" class="sidebar-logo" data-page="home">
+            <span>SM</span>
+            <small>soraya</small>
         </a>
 
+        <nav class="sidebar-nav">
 
-        <a
-            href="#about"
-            data-page="about"
-            aria-label="About"
-        >
-            <i class="fa-solid fa-user"></i>
-            <span>About</span>
-        </a>
-
-
-        <a
-            href="#experience"
-            data-page="experience"
-            aria-label="Experience"
-        >
-            <i class="fa-solid fa-briefcase"></i>
-            <span>Experience</span>
-        </a>
-
-
-        <a
-            href="#projects"
-            data-page="projects"
-            aria-label="Projects"
-        >
-            <i class="fa-solid fa-code"></i>
-            <span>Projects</span>
-        </a>
-
-
-        <a
-            href="#contact"
-            data-page="contact"
-            aria-label="Contact"
-        >
-            <i class="fa-solid fa-envelope"></i>
-            <span>Contact</span>
-        </a>
-
-    </nav>
-
-
-    <div class="sidebar-socials">
-
-        <a
-            href="https://www.linkedin.com/in/sorayamosavi"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="LinkedIn"
-        >
-            <i class="fa-brands fa-linkedin-in"></i>
-        </a>
-
-
-        <a
-            href="https://github.com/SorayaM0"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="GitHub"
-        >
-            <i class="fa-brands fa-github"></i>
-        </a>
-
-    </div>
-
-</aside>
-
-
-
-<!-- =========================================
-     HOME
-========================================= -->
-
-<header
-    id="home"
-    class="page hero active-page"
->
-
-    <div class="hero-text">
-
-        <p class="hero-hi">
-            hi,
-        </p>
-
-
-        <h1>
-            i'm soraya
-        </h1>
-
-
-        <h2>
-            cs + software<br>
-            engineering.
-        </h2>
-
-
-        <p class="hero-description">
-            rutgers university / building thoughtful software /
-            frontend + backend + product
-        </p>
-
-
-        <div class="hero-buttons">
-
-            <a
-                href="#contact"
-                class="outline-btn page-link"
-                data-page="contact"
-            >
-                contact me
+            <a href="#home" data-page="home" class="active" aria-label="Home">
+                <i class="fa-solid fa-house"></i>
+                <span>Home</span>
             </a>
 
-        </div>
-
-    </div>
-
-
-
-    <!-- Decorative coding graphic -->
-
-    <div class="hero-graphic">
-
-        <div class="orbit orbit-one"></div>
-
-        <div class="orbit orbit-two"></div>
-
-        <div class="orbit orbit-three"></div>
-
-
-        <div class="code-circle">
-            &lt;/&gt;
-        </div>
-
-    </div>
-
-</header>
-
-
-
-<!-- =========================================
-     ABOUT
-========================================= -->
-
-<section
-    id="about"
-    class="page page-section about-section"
->
-
-
-    <div class="about-content">
-
-        <p class="section-label">
-            GET TO KNOW ME
-        </p>
-
-
-        <h2>
-            about me.
-        </h2>
-
-
-        <p>
-            I'm a Computer Science student at Rutgers University
-            interested in software engineering and product development.
-            I enjoy working across backend and frontend technologies,
-            solving problems, and turning ideas into useful applications.
-        </p>
-
-
-        <p>
-            I'm also interested in product management and understanding
-            how engineering decisions, user needs, and product strategy
-            come together to create meaningful software experiences.
-        </p>
-
-
-
-        <!-- SKILLS -->
-
-        <div class="skills-section">
-
-            <h3>
-                tech i work with.
-            </h3>
-
-
-            <div class="skills">
-
-                <span>C#</span>
-
-                <span>.NET</span>
-
-                <span>Python</span>
-
-                <span>Java</span>
-
-                <span>SQL</span>
-
-                <span>JavaScript</span>
-
-                <span>HTML</span>
-
-                <span>CSS</span>
-
-                <span>Git</span>
-
-                <span>GitHub</span>
-
-            </div>
-
-        </div>
-
-    </div>
-
-
-
-    <div class="about-photo">
-
-        <img
-            src="assets/soraya.jpg"
-            alt="Portrait of Soraya Mosavi"
-        >
-
-    </div>
-
-</section>
-
-
-
-<!-- =========================================
-     EXPERIENCE
-========================================= -->
-
-<section
-    id="experience"
-    class="page page-section experience-section"
->
-
-    <div class="section-wrapper">
-
-        <p class="section-label">
-            MY JOURNEY
-        </p>
-
-
-        <h2>
-            experience.
-        </h2>
-
-
-
-        <div class="timeline">
-
-
-            <!-- SOFTWARE DEVELOPER -->
-
-            <article class="timeline-item">
-
-                <div class="timeline-dot"></div>
-
-
-                <div class="experience-card">
-
-                    <div class="experience-header">
-
-                        <div>
-
-                            <h3>
-                                Student Software Developer
-                            </h3>
-
-                            <h4>
-                                RutgersIPO
-                            </h4>
-
-                        </div>
-
-
-                        <span>
-                            Jul 2025 – Present
-                        </span>
-
-                    </div>
-
-
-
-                    <ul>
-
-                        <li>
-                            Developed and modernized Rutgers applications,
-                            contributing to the Fire Inspection application
-                            and other internal systems using C#, .NET,
-                            ASP.NET MVC, Razor, JavaScript, SQL Server,
-                            and Oracle.
-                        </li>
-
-
-                        <li>
-                            Enhanced a C#/.NET Worker Service by implementing
-                            configurable SMTP recipient batching, structured
-                            logging, exception handling, and strongly typed
-                            configuration.
-                        </li>
-
-
-                        <li>
-                            Modernized ASP.NET MVC interfaces by restructuring
-                            forms, navigation, validation feedback, input
-                            states, and responsive layouts.
-                        </li>
-
-
-                        <li>
-                            Used SQL Server and Oracle SQL Developer to
-                            create test data, validate processing results,
-                            execute queries, and diagnose configuration
-                            and runtime issues.
-                        </li>
-
-                    </ul>
-
-                </div>
-
-               <!-- SCARLET LABS -->
-
-<article class="timeline-item">
-
-    <div class="timeline-dot"></div>
-
-    <div class="experience-card">
-
-        <div class="experience-header">
-
-            <div>
-
-                <h3>
-                    Software Engineer — Scarlet Labs
-                </h3>
-
-                <h4>
-                    Rutgers University Department of Computer Science
-                </h4>
-
-            </div>
-
-            <span>
-                Fall 2026
-            </span>
-
-        </div>
-
-        <ul>
-
-            <li>
-                Collaborate on an engineering team to design,
-                develop, and ship a production-ready software
-                application through three Agile development sprints.
-            </li>
-
-            <li>
-                Design system architecture and technical
-                specifications, including API endpoints, frontend
-                component structures, data flows, and technology
-                stack decisions.
-            </li>
-
-            <li>
-                Develop features through ticket-based workflows
-                using Git/GitHub, isolated feature branches,
-                pull requests, and peer code reviews.
-            </li>
-
-            <li>
-                Participate in sprint planning, asynchronous
-                standups, technical reviews, and retrospectives
-                with guidance from an industry mentor.
-            </li>
-
-            <li>
-                Write actionable engineering tickets with defined
-                requirements, implementation tasks, acceptance
-                criteria, and technical dependencies.
-            </li>
-
-            <li>
-                Present and live-demo the completed application
-                to Rutgers Computer Science faculty, department
-                leadership, and industry professionals at the
-                Scarlet Labs Final Showcase.
-            </li>
-
-        </ul>
-
-    </div>
-
-</article>
-            </article>
-
-         <!-- HACK4IMPACT -->
-
-<article class="timeline-item">
-
-    <div class="timeline-dot"></div>
-
-    <div class="experience-card">
-
-        <div class="experience-header">
-
-            <div>
-
-                <h3>
-                    Frontend Developer
-                </h3>
-
-                <h4>
-                    Hack4Impact — Rutgers Chapter
-                </h4>
-
-            </div>
-
-            <span>
-                Sep 2026 – Present
-            </span>
-
-        </div>
-
-
-        <ul>
-
-            <li>
-                Develop frontend features for a software application
-                built in partnership with a nonprofit organization.
-            </li>
-
-            <li>
-                Collaborate with a student engineering team to build
-                technology that supports the nonprofit's needs and
-                social-impact mission.
-            </li>
-
-            <li>
-                Contribute to the design and implementation of
-                user-facing interfaces as part of Hack4Impact's
-                Rutgers development team.
-            </li>
-
-        </ul>
-
-    </div>
-
-</article>
-
-            <!-- IT SUPPORT -->
-
-            <article class="timeline-item">
-
-                <div class="timeline-dot"></div>
-
-
-                <div class="experience-card">
-
-                    <div class="experience-header">
-
-                        <div>
-
-                            <h3>
-                                IT Support Intern
-                            </h3>
-
-                            <h4>
-                                RutgersIPO
-                            </h4>
-
-                        </div>
-
-
-                        <span>
-                            Jun 2025 – Jul 2025
-                        </span>
-
-                    </div>
-
-
-                    <ul>
-
-                        <li>
-                            Diagnosed hardware, software, network,
-                            authentication, and Windows workstation issues
-                            and identified root causes for recurring
-                            technical problems.
-                        </li>
-
-
-                        <li>
-                            Troubleshot account access, connectivity,
-                            university applications, peripherals, and
-                            system configuration issues.
-                        </li>
-
-
-                        <li>
-                            Configured Windows devices, installed required
-                            software, applied system updates, and prepared
-                            hardware for faculty and staff.
-                        </li>
-
-                    </ul>
-
-                </div>
-
-            </article>
-
-
-
-            <!-- COURSE GRADER -->
-
-            <article class="timeline-item">
-
-                <div class="timeline-dot"></div>
-
-
-                <div class="experience-card">
-
-                    <div class="experience-header">
-
-                        <div>
-
-                            <h3>
-                                Course Grader — Introduction to Computer Science
-                            </h3>
-
-                            <h4>
-                                Rutgers University • Department of Computer Science
-                            </h4>
-
-                        </div>
-
-
-                        <span>
-                            Jan 2025 – May 2025
-                        </span>
-
-                    </div>
-
-
-                    <ul>
-
-                        <li>
-                            Evaluated programming assignments, homework,
-                            and exams against established grading criteria
-                            and course requirements.
-                        </li>
-
-
-                        <li>
-                            Reviewed student code for correctness,
-                            programming concepts, and problem-solving
-                            approaches.
-                        </li>
-
-
-                        <li>
-                            Collaborated with professors to align assessment
-                            standards and ensure grading criteria were
-                            applied consistently.
-                        </li>
-
-                    </ul>
-
-                </div>
-
-            </article>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-
-<!-- =========================================
-     PROJECTS
-========================================= -->
-
-<section
-    id="projects"
-    class="page page-section projects-section"
->
-
-    <div class="section-wrapper">
-
-        <p class="section-label">
-            WHAT I'M BUILDING
-        </p>
-
-
-        <h2>
-            projects.
-        </h2>
-
-
-
-        <!-- =====================================
-             CAREERPILOT
-        ====================================== -->
-
-        <article class="project-row">
-
-
-            <div class="project-info">
-
-                <span class="project-status">
-                    COMPLETED
-                </span>
-
-
-                <h3>
-                    CareerPilot: AI-Powered
-                    Job Application Tracker
-                </h3>
-
-
-                <p class="project-description">
-
-                    Full-stack job application management platform for
-                    organizing opportunities, tracking progress through
-                    the hiring pipeline, analyzing job descriptions with
-                    AI, and visualizing job-search activity through
-                    analytics.
-
-                </p>
-
-
-                <ul class="project-points">
-
-                    <li>
-                        Full-stack React + Spring Boot architecture
-                        with PostgreSQL persistence.
-                    </li>
-
-                    <li>
-                        OpenAI-powered job description analysis.
-                    </li>
-
-                    <li>
-                        JWT authentication, authorization, and
-                        protected REST API endpoints.
-                    </li>
-
-                </ul>
-
-
-                <p class="project-tech">
-
-                    React • TypeScript • Spring Boot • Java •
-                    PostgreSQL • OpenAI • JWT • Docker
-
-                </p>
-
-
-                <a
-                    href="https://github.com/SorayaM0/career-pilot"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="project-btn"
-                >
-                    view project
-                </a>
-
-            </div>
-
-
-
-            <div class="career-gallery">
-
-
-                <img
-                    src="assets/careerpilot-dashboard.png"
-                    alt="CareerPilot Dashboard"
-                    class="career-main"
-                >
-
-
-                <div class="career-thumbnails">
-
-
-                    <img
-                        src="assets/careerpilot-login.png"
-                        alt="CareerPilot Login"
-                    >
-
-
-                    <img
-                        src="assets/careerpilot-add-application.png"
-                        alt="CareerPilot Add Application"
-                    >
-
-
-                    <img
-                        src="assets/careerpilot-ai.png"
-                        alt="CareerPilot AI Assistant"
-                    >
-
-
-                    <img
-                        src="assets/careerpilot-analytics.png"
-                        alt="CareerPilot Analytics"
-                    >
-
-
-                </div>
-
-            </div>
-
-        </article>
-
-            <!-- =====================================
-             STUDYSYNC
-        ====================================== -->
-
-        <article class="project-row">
-
-            <div class="project-info">
-
-                <span class="project-status">
-                    COMPLETED
-                </span>
-
-                <h3>
-                    StudySync: Collaborative
-                    Study Workspace
-                </h3>
-
-                <p class="project-description">
-                    Full-stack study workspace for students to organize
-                    courses, share notes, and collaborate with classmates
-                    in real time.
-                </p>
-
-                <ul class="project-points">
-
-                    <li>
-                        Built shared course workspaces with member
-                        invitations and collaborative note management.
-                    </li>
-
-                    <li>
-                        Used WebSockets to sync note changes between
-                        connected users without requiring a page refresh.
-                    </li>
-
-                    <li>
-                        Implemented JWT authentication, user permissions,
-                        and PostgreSQL relationships for users, spaces,
-                        memberships, and notes.
-                    </li>
-
-                </ul>
-
-                <p class="project-tech">
-                    React • TypeScript • FastAPI • Python • PostgreSQL •
-                    SQLAlchemy • WebSockets • JWT
-                </p>
-
-                <a
-                    href="https://github.com/SorayaM0/studysync"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="project-btn"
-                >
-                    view project
-                </a>
-
-            </div>
-
-
-            <div class="studysync-gallery">
-
-                <img
-                    src="assets/ss-dashboard.png"
-                    alt="StudySync dashboard"
-                    class="studysync-main"
-                >
-
-                <div class="studysync-thumbnails">
-
-                    <img
-                        src="assets/ss-space.png"
-                        alt="StudySync collaborative study space"
-                    >
-
-                    <img
-                        src="assets/ss-notes.png"
-                        alt="StudySync shared notes"
-                    >
-
-                    <img
-                        src="assets/ss-live.png"
-                        alt="StudySync real-time collaboration"
-                    >
-
-                </div>
-
-            </div>
-
-        </article>
-       <!-- =====================================
-     PARKED
-====================================== -->
-
-<article class="project-row">
-
-    <div class="project-info">
-
-        <span class="project-status">
-            COMPLETED
-        </span>
-
-        <h3>
-            Parked: Smart Parking Companion
-        </h3>
-
-        <p class="project-description">
-            Native iOS parking companion that saves a driver's
-            parked-car location, tracks parking expiration, and
-            helps users navigate back to their vehicle.
-        </p>
-
-        <ul class="project-points">
-
-            <li>
-                Captures and persists parked-car locations using
-                Core Location, MapKit, and SwiftData.
-            </li>
-
-            <li>
-                Provides walking directions, parking timers, and
-                local expiration reminders.
-            </li>
-
-            <li>
-                Supports parking notes, photos, active and completed
-                sessions, and persistent parking history.
-            </li>
-
-        </ul>
-
-        <p class="project-tech">
-            Swift • SwiftUI • MapKit • Core Location • SwiftData •
-            UserNotifications • PhotosUI
-        </p>
-
-        <a
-            href="https://github.com/SorayaM0/parked-ios"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="project-btn"
-        >
-            view project
-        </a>
-
-    </div>
-
-
-    <div class="parked-gallery">
-
-        <img
-            src="assets/home.png"
-            alt="Parked iOS home screen"
-        >
-
-        <img
-            src="assets/save-parking.png"
-            alt="Parked save parking screen"
-        >
-
-        <img
-            src="assets/active-parking.png"
-            alt="Parked active parking screen"
-        >
-
-        <img
-            src="assets/parking-history.png"
-            alt="Parked parking history screen"
-        >
-
-    </div>
-
-</article>
-     <!-- =====================================
-     ROUTERU
-====================================== -->
-
-<article class="project-row">
-
-    <div class="project-info">
-
-        <span class="project-status">
-            COMPLETED
-        </span>
-
-        <h3>
-            RouteRU: Rutgers Bus Route Planner
-        </h3>
-
-        <p class="project-description">
-            Full-stack route planner for Rutgers–New Brunswick
-            that uses GTFS bus schedules and time-dependent
-            graph routing to find the earliest available route
-            based on departure time and service date.
-        </p>
-
-        <ul class="project-points">
-
-            <li>
-                Built a time-dependent Dijkstra-style routing
-                algorithm using a priority queue.
-            </li>
-
-            <li>
-                Processes Rutgers GTFS schedules, service
-                calendars, bus transfers, and wait times.
-            </li>
-
-            <li>
-                Built a FastAPI backend and React + TypeScript
-                frontend with automated routing tests.
-            </li>
-
-        </ul>
-
-        <p class="project-tech">
-            React • TypeScript • Python • FastAPI •
-            GTFS • Dijkstra • pytest
-        </p>
-
-        <a
-            href="https://github.com/SorayaM0/routeru"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="project-btn"
-        >
-            view project
-        </a>
-
-    </div>
-
-    <div class="routeru-gallery">
-
-        <img
-            src="assets/home1.png"
-            alt="RouteRU route planner"
-            class="routeru-main"
-        >
-    
-        <img
-            src="assets/home2.png"
-            alt="RouteRU route results"
-            class="routeru-secondary"
-        >
-    
-    </div>
-
-</article>
-
-        <!-- =====================================
-             CAFE MANAGEMENT SYSTEM
-        ====================================== -->
-
-        <article class="project-row">
-
-
-            <div class="project-info">
-
-                <span class="project-status">
-                    COMPLETED
-                </span>
-
-
-                <h3>
-                    Cafe Management System
-                </h3>
-
-
-                <p class="project-description">
-
-                    Desktop application for managing cafe menu items,
-                    customer orders, pricing, and cafe operations through
-                    an interactive graphical interface.
-
-                </p>
-
-
-                <ul class="project-points">
-
-                    <li>
-                        Interactive JavaFX order management interface.
-                    </li>
-
-                    <li>
-                        Automated pricing and order calculations.
-                    </li>
-
-                    <li>
-                        SQLite persistence for menu and order data.
-                    </li>
-
-                </ul>
-
-
-                <p class="project-tech">
-                    Java • JavaFX • SQLite
-                </p>
-
-
-                <a
-                    href="https://github.com/SorayaM0/ru-cafe-ordering-system"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="project-btn"
-                >
-                    view project
-                </a>
-
-            </div>
-
-
-
-            <div class="cafe-gallery">
-
-
-                <img
-                    src="assets/dashboard.png"
-                    alt="Cafe Management System dashboard"
-                >
-
-
-                <img
-                    src="assets/donut.png"
-                    alt="Cafe Management System ordering screen"
-                >
-
-
-            </div>
-
-        </article>
-
-
-
-        <!-- =====================================
-             STUDENT GRADE TRACKER
-        ====================================== -->
-
-        <article class="project-row">
-
-
-            <div class="project-info">
-
-                <span class="project-status">
-                    COMPLETED
-                </span>
-
-
-                <h3>
-                    Student Grade Tracker
-                </h3>
-
-
-                <p class="project-description">
-
-                    JavaFX desktop application for managing students
-                    and tracking academic performance through an
-                    intuitive graphical interface.
-
-                </p>
-
-
-                <ul class="project-points">
-
-                    <li>
-                        Automatic student averages and class statistics.
-                    </li>
-
-                    <li>
-                        Identifies top-performing students.
-                    </li>
-
-                    <li>
-                        Input validation and object-oriented design.
-                    </li>
-
-                </ul>
-
-
-                <p class="project-tech">
-
-                    Java • JavaFX • Maven • CSS • OOP
-
-                </p>
-
-
-                <a
-                    href="https://github.com/SorayaM0/student-grade-tracker"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="project-btn"
-                >
-                    view project
-                </a>
-
-            </div>
-
-
-
-            <div class="grade-gallery">
-
-                <img
-                    src="assets/student-grade-tracker.png"
-                    alt="Student Grade Tracker application"
-                >
-
-            </div>
-
-        </article>
-
-    </div>
-
-</section>
-
-
-
-<!-- =========================================
-     CONTACT
-========================================= -->
-
-<section
-    id="contact"
-    class="page page-section contact-section"
->
-
-
-    <div class="contact-intro">
-
-        <p class="section-label">
-            LET'S CONNECT
-        </p>
-
-
-        <h2>
-            contact me.
-        </h2>
-
-
-        <p>
-
-            Have a question, opportunity, or just want to connect?
-            I'd love to hear from you.
-
-        </p>
-
-
-
-        <div class="contact-socials">
-
-
-            <a href="mailto:sorayamosavi36@gmail.com">
-                email
+            <a href="#about" data-page="about" aria-label="About">
+                <i class="fa-solid fa-user"></i>
+                <span>About</span>
             </a>
 
-
-            <a
-                href="https://github.com/SorayaM0"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                github
+            <a href="#experience" data-page="experience" aria-label="Experience">
+                <i class="fa-solid fa-briefcase"></i>
+                <span>Experience</span>
             </a>
 
+            <a href="#projects" data-page="projects" aria-label="Projects">
+                <i class="fa-solid fa-code"></i>
+                <span>Projects</span>
+            </a>
+
+            <a href="#contact" data-page="contact" aria-label="Contact">
+                <i class="fa-solid fa-envelope"></i>
+                <span>Contact</span>
+            </a>
+
+        </nav>
+
+        <div class="sidebar-socials">
 
             <a
                 href="https://www.linkedin.com/in/sorayamosavi"
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label="LinkedIn"
             >
-                linkedin
+                <i class="fa-brands fa-linkedin-in"></i>
             </a>
 
+            <a
+                href="https://github.com/SorayaM0"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub"
+            >
+                <i class="fa-brands fa-github"></i>
+            </a>
 
         </div>
 
-    </div>
+    </aside>
 
 
+    <!-- =====================================
+         HOME
+    ====================================== -->
 
-    <div class="contact-form-wrapper">
+    <header id="home" class="page hero active-page">
 
+        <div class="hero-text">
 
-        <form
-            id="contact-form"
-            class="contact-form"
-            action="https://formspree.io/f/xwlebbpy"
-            method="POST"
-        >
+            <p class="hero-hi">hi,</p>
 
+            <h1>i'm soraya</h1>
 
-            <div class="form-group">
+            <h2>
+                cs + software<br>
+                engineering.
+            </h2>
 
-                <label for="name">
-                    name
-                </label>
+            <p class="hero-description">
+                rutgers university / building thoughtful software /
+                frontend + backend + product
+            </p>
 
+            <div class="hero-buttons">
 
-                <input
-                    type="text"
-                    id="name"
-                    name="name"
-                    placeholder="Your name"
-                    required
+                <a
+                    href="#contact"
+                    class="outline-btn page-link"
+                    data-page="contact"
                 >
+                    contact me
+                </a>
 
             </div>
 
+        </div>
+
+        <div class="hero-graphic">
+
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="orbit orbit-three"></div>
+
+            <div class="code-circle">
+                &lt;/&gt;
+            </div>
+
+        </div>
+
+    </header>
 
 
-            <div class="form-group">
+    <!-- =====================================
+         ABOUT
+    ====================================== -->
 
-                <label for="email">
-                    email
-                </label>
+    <section id="about" class="page page-section about-section">
 
+        <div class="about-content">
 
-                <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    placeholder="Your email"
-                    required
-                >
+            <p class="section-label">
+                GET TO KNOW ME
+            </p>
+
+            <h2>about me.</h2>
+
+            <p>
+                I'm a Computer Science student at Rutgers University
+                interested in software engineering and product development.
+                I enjoy working across backend and frontend technologies,
+                solving problems, and turning ideas into useful applications.
+            </p>
+
+            <p>
+                I'm also interested in product management and understanding
+                how engineering decisions, user needs, and product strategy
+                come together to create meaningful software experiences.
+            </p>
+
+            <div class="skills-section">
+
+                <h3>tech i work with.</h3>
+
+                <div class="skills">
+
+                    <span>C#</span>
+                    <span>.NET</span>
+                    <span>Python</span>
+                    <span>Java</span>
+                    <span>SQL</span>
+                    <span>JavaScript</span>
+                    <span>TypeScript</span>
+                    <span>React</span>
+                    <span>Next.js</span>
+                    <span>Tailwind CSS</span>
+                    <span>REST APIs</span>
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>Git</span>
+                    <span>GitHub</span>
+
+                </div>
 
             </div>
 
+        </div>
 
+        <div class="about-photo">
 
-            <div class="form-group full-width">
-
-                <label for="message">
-                    message
-                </label>
-
-
-                <textarea
-                    id="message"
-                    name="message"
-                    placeholder="Your message"
-                    required
-                ></textarea>
-
-            </div>
-
-
-
-            <button
-                type="submit"
-                class="send-btn"
+            <img
+                src="assets/soraya.jpg"
+                alt="Portrait of Soraya Mosavi"
             >
-                send message
-            </button>
+
+        </div>
+
+    </section>
 
 
-        </form>
+    <!-- =====================================
+         EXPERIENCE
+    ====================================== -->
 
-    </div>
+    <section id="experience" class="page page-section experience-section">
 
-</section>
+        <div class="section-wrapper">
 
+            <p class="section-label">
+                MY JOURNEY
+            </p>
 
+            <h2>experience.</h2>
 
-<!-- =========================================
-     PAGE NAVIGATION JAVASCRIPT
-========================================= -->
-
-<script>
-
-    const pages =
-        document.querySelectorAll(".page");
+            <div class="timeline">
 
 
-    const navigationLinks =
-        document.querySelectorAll(
+                <!-- STUDENT SOFTWARE DEVELOPER -->
+
+                <article class="timeline-item">
+
+                    <div class="timeline-dot"></div>
+
+                    <div class="experience-card">
+
+                        <div class="experience-header">
+
+                            <div>
+                                <h3>Student Software Developer</h3>
+                                <h4>RutgersIPO</h4>
+                            </div>
+
+                            <span>Jul 2025 – Present</span>
+
+                        </div>
+
+                        <ul>
+
+                            <li>
+                                Developed and modernized Rutgers applications,
+                                contributing to the Fire Inspection application
+                                and other internal systems using C#, .NET,
+                                ASP.NET MVC, Razor, JavaScript, SQL Server,
+                                and Oracle.
+                            </li>
+
+                            <li>
+                                Enhanced a C#/.NET Worker Service by implementing
+                                configurable SMTP recipient batching, structured
+                                logging, exception handling, and strongly typed
+                                configuration.
+                            </li>
+
+                            <li>
+                                Modernized ASP.NET MVC interfaces by restructuring
+                                forms, navigation, validation feedback, input
+                                states, and responsive layouts.
+                            </li>
+
+                            <li>
+                                Used SQL Server and Oracle SQL Developer to
+                                create test data, validate processing results,
+                                execute queries, and diagnose configuration
+                                and runtime issues.
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </article>
+
+
+                <!-- =====================================
+                     SCARLET LABS - UPDATED
+                ====================================== -->
+
+                <article class="timeline-item">
+
+                    <div class="timeline-dot"></div>
+
+                    <div class="experience-card">
+
+                        <div class="experience-header">
+
+                            <div>
+
+                                <h3>
+                                    Software Engineer — Scarlet Labs
+                                </h3>
+
+                                <h4>
+                                    Rutgers University Department of Computer Science
+                                </h4>
+
+                            </div>
+
+                            <span>Fall 2026</span>
+
+                        </div>
+
+                        <ul>
+
+                            <li>
+                                Developed frontend features for KnightConnect,
+                                a hackathon teammate-matching platform, using
+                                Next.js, React, TypeScript, and Tailwind CSS.
+                            </li>
+
+                            <li>
+                                Integrated Django REST Framework APIs to
+                                retrieve and manage incoming and outgoing
+                                connection requests, replacing static mock
+                                data with real backend responses.
+                            </li>
+
+                            <li>
+                                Implemented profile editing and contact
+                                method management, connecting React forms
+                                to authenticated REST endpoints using
+                                GET, POST, and PATCH requests.
+                            </li>
+
+                            <li>
+                                Integrated accept, decline, and cancel
+                                request workflows using asynchronous
+                                API calls, React state management,
+                                loading states, and error handling.
+                            </li>
+
+                            <li>
+                                Worked with session-based authentication
+                                and CSRF protection to support secure
+                                communication between the Next.js frontend
+                                and Django backend.
+                            </li>
+
+                            <li>
+                                Collaborated through Git feature branches,
+                                pull requests, code reviews, and Agile
+                                development sprints to integrate features
+                                into a shared codebase.
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </article>
+
+
+                <!-- HACK4IMPACT -->
+
+                <article class="timeline-item">
+
+                    <div class="timeline-dot"></div>
+
+                    <div class="experience-card">
+
+                        <div class="experience-header">
+
+                            <div>
+
+                                <h3>Frontend Developer</h3>
+
+                                <h4>
+                                    Hack4Impact — Rutgers Chapter
+                                </h4>
+
+                            </div>
+
+                            <span>Sep 2026 – Present</span>
+
+                        </div>
+
+                        <ul>
+
+                            <li>
+                                Develop frontend features for a software
+                                application built in partnership with
+                                a nonprofit organization.
+                            </li>
+
+                            <li>
+                                Collaborate with a student engineering
+                                team to build technology that supports
+                                the nonprofit's needs and social-impact
+                                mission.
+                            </li>
+
+                            <li>
+                                Contribute to the design and implementation
+                                of user-facing interfaces as part of
+                                Hack4Impact's Rutgers development team.
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </article>
+
+
+                <!-- IT SUPPORT -->
+
+                <article class="timeline-item">
+
+                    <div class="timeline-dot"></div>
+
+                    <div class="experience-card">
+
+                        <div class="experience-header">
+
+                            <div>
+
+                                <h3>IT Support Intern</h3>
+                                <h4>RutgersIPO</h4>
+
+                            </div>
+
+                            <span>Jun 2025 – Jul 2025</span>
+
+                        </div>
+
+                        <ul>
+
+                            <li>
+                                Diagnosed hardware, software, network,
+                                authentication, and Windows workstation
+                                issues and identified root causes for
+                                recurring technical problems.
+                            </li>
+
+                            <li>
+                                Troubleshot account access, connectivity,
+                                university applications, peripherals,
+                                and system configuration issues.
+                            </li>
+
+                            <li>
+                                Configured Windows devices, installed
+                                required software, applied system updates,
+                                and prepared hardware for faculty and staff.
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </article>
+
+
+                <!-- COURSE GRADER -->
+
+                <article class="timeline-item">
+
+                    <div class="timeline-dot"></div>
+
+                    <div class="experience-card">
+
+                        <div class="experience-header">
+
+                            <div>
+
+                                <h3>
+                                    Course Grader — Introduction to Computer Science
+                                </h3>
+
+                                <h4>
+                                    Rutgers University • Department of Computer Science
+                                </h4>
+
+                            </div>
+
+                            <span>Jan 2025 – May 2025</span>
+
+                        </div>
+
+                        <ul>
+
+                            <li>
+                                Evaluated programming assignments,
+                                homework, and exams against established
+                                grading criteria and course requirements.
+                            </li>
+
+                            <li>
+                                Reviewed student code for correctness,
+                                programming concepts, and problem-solving
+                                approaches.
+                            </li>
+
+                            <li>
+                                Collaborated with professors to align
+                                assessment standards and ensure grading
+                                criteria were applied consistently.
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         PROJECTS
+    ====================================== -->
+
+    <section id="projects" class="page page-section projects-section">
+
+        <div class="section-wrapper">
+
+            <p class="section-label">
+                WHAT I'M BUILDING
+            </p>
+
+            <h2>projects.</h2>
+
+
+            <!-- =====================================
+                 CAREERPILOT
+            ====================================== -->
+
+            <article class="project-row">
+
+                <div class="project-info">
+
+                    <span class="project-status">
+                        COMPLETED
+                    </span>
+
+                    <h3>
+                        CareerPilot: AI-Powered
+                        Job Application Tracker
+                    </h3>
+
+                    <p class="project-description">
+                        Full-stack job application management platform for
+                        organizing opportunities, tracking progress through
+                        the hiring pipeline, analyzing job descriptions with
+                        AI, and visualizing job-search activity through
+                        analytics.
+                    </p>
+
+                    <ul class="project-points">
+
+                        <li>
+                            Full-stack React + Spring Boot architecture
+                            with PostgreSQL persistence.
+                        </li>
+
+                        <li>
+                            OpenAI-powered job description analysis.
+                        </li>
+
+                        <li>
+                            JWT authentication, authorization, and
+                            protected REST API endpoints.
+                        </li>
+
+                    </ul>
+
+                    <p class="project-tech">
+                        React • TypeScript • Spring Boot • Java •
+                        PostgreSQL • OpenAI • JWT • Docker
+                    </p>
+
+                    <a
+                        href="https://github.com/SorayaM0/career-pilot"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-btn"
+                    >
+                        view project
+                    </a>
+
+                </div>
+
+                <div class="career-gallery">
+
+                    <img
+                        src="assets/careerpilot-dashboard.png"
+                        alt="CareerPilot Dashboard"
+                        class="career-main"
+                    >
+
+                    <div class="career-thumbnails">
+
+                        <img
+                            src="assets/careerpilot-login.png"
+                            alt="CareerPilot Login"
+                        >
+
+                        <img
+                            src="assets/careerpilot-add-application.png"
+                            alt="CareerPilot Add Application"
+                        >
+
+                        <img
+                            src="assets/careerpilot-ai.png"
+                            alt="CareerPilot AI Assistant"
+                        >
+
+                        <img
+                            src="assets/careerpilot-analytics.png"
+                            alt="CareerPilot Analytics"
+                        >
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- =====================================
+                 KNIGHTCONNECT - NEW PROJECT
+            ====================================== -->
+
+            <article class="project-row">
+
+                <div class="project-info">
+
+                    <span class="project-status">
+                        COMPLETED
+                    </span>
+
+                    <h3>
+                        KnightConnect: Hackathon Teammate
+                        Matching Platform
+                    </h3>
+
+                    <p class="project-description">
+                        A web platform developed through Rutgers Scarlet Labs
+                        that helps students discover hackathon opportunities,
+                        find teammates based on skills and interests,
+                        and manage team connection requests.
+                        I contributed to frontend development, backend API
+                        integration, profile management, and request workflows.
+                    </p>
+
+                    <ul class="project-points">
+
+                        <li>
+                            Integrated Django REST API endpoints with
+                            Next.js and React to fetch and display
+                            real incoming and outgoing connection requests,
+                            replacing hardcoded frontend data.
+                        </li>
+
+                        <li>
+                            Implemented profile editing and contact
+                            method management using React hooks,
+                            TypeScript, and authenticated GET,
+                            POST, and PATCH requests.
+                        </li>
+
+                        <li>
+                            Connected accept, decline, and cancel
+                            request actions to backend endpoints,
+                            with asynchronous state management,
+                            loading indicators, and error handling.
+                        </li>
+
+                    </ul>
+
+                    <p class="project-tech">
+                        Next.js • React • TypeScript • Tailwind CSS •
+                        Django REST Framework • REST APIs • Git • GitHub
+                    </p>
+
+                    <a
+                        href="https://github.com/Afn377/KnightConnect"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-btn"
+                    >
+                        view project
+                    </a>
+
+                </div>
+
+                <!--
+                    KNIGHTCONNECT SCREENSHOTS
+
+                    When you have screenshots, save them as:
+
+                    assets/knightconnect-requests.png
+                    assets/knightconnect-profile.png
+
+                    Then uncomment the gallery below.
+
+                    <div class="knightconnect-gallery">
+
+                        <img
+                            src="assets/knightconnect-requests.png"
+                            alt="KnightConnect Requests Page"
+                        >
+
+                        <img
+                            src="assets/knightconnect-profile.png"
+                            alt="KnightConnect Profile Page"
+                        >
+
+                    </div>
+                -->
+
+            </article>
+
+
+            <!-- =====================================
+                 STUDYSYNC
+            ====================================== -->
+
+            <article class="project-row">
+
+                <div class="project-info">
+
+                    <span class="project-status">
+                        COMPLETED
+                    </span>
+
+                    <h3>
+                        StudySync: Collaborative
+                        Study Workspace
+                    </h3>
+
+                    <p class="project-description">
+                        Full-stack study workspace for students to organize
+                        courses, share notes, and collaborate with classmates
+                        in real time.
+                    </p>
+
+                    <ul class="project-points">
+
+                        <li>
+                            Built shared course workspaces with member
+                            invitations and collaborative note management.
+                        </li>
+
+                        <li>
+                            Used WebSockets to sync note changes between
+                            connected users without requiring a page refresh.
+                        </li>
+
+                        <li>
+                            Implemented JWT authentication, user permissions,
+                            and PostgreSQL relationships for users, spaces,
+                            memberships, and notes.
+                        </li>
+
+                    </ul>
+
+                    <p class="project-tech">
+                        React • TypeScript • FastAPI • Python • PostgreSQL •
+                        SQLAlchemy • WebSockets • JWT
+                    </p>
+
+                    <a
+                        href="https://github.com/SorayaM0/studysync"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-btn"
+                    >
+                        view project
+                    </a>
+
+                </div>
+
+                <div class="studysync-gallery">
+
+                    <img
+                        src="assets/ss-dashboard.png"
+                        alt="StudySync dashboard"
+                        class="studysync-main"
+                    >
+
+                    <div class="studysync-thumbnails">
+
+                        <img
+                            src="assets/ss-space.png"
+                            alt="StudySync collaborative study space"
+                        >
+
+                        <img
+                            src="assets/ss-notes.png"
+                            alt="StudySync shared notes"
+                        >
+
+                        <img
+                            src="assets/ss-live.png"
+                            alt="StudySync real-time collaboration"
+                        >
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- =====================================
+                 PARKED
+            ====================================== -->
+
+            <article class="project-row">
+
+                <div class="project-info">
+
+                    <span class="project-status">
+                        COMPLETED
+                    </span>
+
+                    <h3>
+                        Parked: Smart Parking Companion
+                    </h3>
+
+                    <p class="project-description">
+                        Native iOS parking companion that saves a driver's
+                        parked-car location, tracks parking expiration,
+                        and helps users navigate back to their vehicle.
+                    </p>
+
+                    <ul class="project-points">
+
+                        <li>
+                            Captures and persists parked-car locations
+                            using Core Location, MapKit, and SwiftData.
+                        </li>
+
+                        <li>
+                            Provides walking directions, parking timers,
+                            and local expiration reminders.
+                        </li>
+
+                        <li>
+                            Supports parking notes, photos, active and
+                            completed sessions, and persistent parking history.
+                        </li>
+
+                    </ul>
+
+                    <p class="project-tech">
+                        Swift • SwiftUI • MapKit • Core Location •
+                        SwiftData • UserNotifications • PhotosUI
+                    </p>
+
+                    <a
+                        href="https://github.com/SorayaM0/parked-ios"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-btn"
+                    >
+                        view project
+                    </a>
+
+                </div>
+
+                <div class="parked-gallery">
+
+                    <img
+                        src="assets/home.png"
+                        alt="Parked iOS home screen"
+                    >
+
+                    <img
+                        src="assets/save-parking.png"
+                        alt="Parked save parking screen"
+                    >
+
+                    <img
+                        src="assets/active-parking.png"
+                        alt="Parked active parking screen"
+                    >
+
+                    <img
+                        src="assets/parking-history.png"
+                        alt="Parked parking history screen"
+                    >
+
+                </div>
+
+            </article>
+
+
+            <!-- =====================================
+                 ROUTERU
+            ====================================== -->
+
+            <article class="project-row">
+
+                <div class="project-info">
+
+                    <span class="project-status">
+                        COMPLETED
+                    </span>
+
+                    <h3>
+                        RouteRU: Rutgers Bus Route Planner
+                    </h3>
+
+                    <p class="project-description">
+                        Full-stack route planner for Rutgers–New Brunswick
+                        that uses GTFS bus schedules and time-dependent
+                        graph routing to find the earliest available route
+                        based on departure time and service date.
+                    </p>
+
+                    <ul class="project-points">
+
+                        <li>
+                            Built a time-dependent Dijkstra-style routing
+                            algorithm using a priority queue.
+                        </li>
+
+                        <li>
+                            Processes Rutgers GTFS schedules, service
+                            calendars, bus transfers, and wait times.
+                        </li>
+
+                        <li>
+                            Built a FastAPI backend and React + TypeScript
+                            frontend with automated routing tests.
+                        </li>
+
+                    </ul>
+
+                    <p class="project-tech">
+                        React • TypeScript • Python • FastAPI •
+                        GTFS • Dijkstra • pytest
+                    </p>
+
+                    <a
+                        href="https://github.com/SorayaM0/routeru"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-btn"
+                    >
+                        view project
+                    </a>
+
+                </div>
+
+                <div class="routeru-gallery">
+
+                    <img
+                        src="assets/home1.png"
+                        alt="RouteRU route planner"
+                        class="routeru-main"
+                    >
+
+                    <img
+                        src="assets/home2.png"
+                        alt="RouteRU route results"
+                        class="routeru-secondary"
+                    >
+
+                </div>
+
+            </article>
+
+
+            <!-- =====================================
+                 CAFE MANAGEMENT SYSTEM
+            ====================================== -->
+
+            <article class="project-row">
+
+                <div class="project-info">
+
+                    <span class="project-status">
+                        COMPLETED
+                    </span>
+
+                    <h3>
+                        Cafe Management System
+                    </h3>
+
+                    <p class="project-description">
+                        Desktop application for managing cafe menu items,
+                        customer orders, pricing, and cafe operations
+                        through an interactive graphical interface.
+                    </p>
+
+                    <ul class="project-points">
+
+                        <li>
+                            Interactive JavaFX order management interface.
+                        </li>
+
+                        <li>
+                            Automated pricing and order calculations.
+                        </li>
+
+                        <li>
+                            SQLite persistence for menu and order data.
+                        </li>
+
+                    </ul>
+
+                    <p class="project-tech">
+                        Java • JavaFX • SQLite
+                    </p>
+
+                    <a
+                        href="https://github.com/SorayaM0/ru-cafe-ordering-system"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-btn"
+                    >
+                        view project
+                    </a>
+
+                </div>
+
+                <div class="cafe-gallery">
+
+                    <img
+                        src="assets/dashboard.png"
+                        alt="Cafe Management System dashboard"
+                    >
+
+                    <img
+                        src="assets/donut.png"
+                        alt="Cafe Management System ordering screen"
+                    >
+
+                </div>
+
+            </article>
+
+
+            <!-- =====================================
+                 STUDENT GRADE TRACKER
+            ====================================== -->
+
+            <article class="project-row">
+
+                <div class="project-info">
+
+                    <span class="project-status">
+                        COMPLETED
+                    </span>
+
+                    <h3>
+                        Student Grade Tracker
+                    </h3>
+
+                    <p class="project-description">
+                        JavaFX desktop application for managing students
+                        and tracking academic performance through an
+                        intuitive graphical interface.
+                    </p>
+
+                    <ul class="project-points">
+
+                        <li>
+                            Automatic student averages and class statistics.
+                        </li>
+
+                        <li>
+                            Identifies top-performing students.
+                        </li>
+
+                        <li>
+                            Input validation and object-oriented design.
+                        </li>
+
+                    </ul>
+
+                    <p class="project-tech">
+                        Java • JavaFX • Maven • CSS • OOP
+                    </p>
+
+                    <a
+                        href="https://github.com/SorayaM0/student-grade-tracker"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-btn"
+                    >
+                        view project
+                    </a>
+
+                </div>
+
+                <div class="grade-gallery">
+
+                    <img
+                        src="assets/student-grade-tracker.png"
+                        alt="Student Grade Tracker application"
+                    >
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         CONTACT
+    ====================================== -->
+
+    <section id="contact" class="page page-section contact-section">
+
+        <div class="contact-intro">
+
+            <p class="section-label">
+                LET'S CONNECT
+            </p>
+
+            <h2>contact me.</h2>
+
+            <p>
+                Have a question, opportunity, or just want to connect?
+                I'd love to hear from you.
+            </p>
+
+            <div class="contact-socials">
+
+                <a href="mailto:sorayamosavi36@gmail.com">
+                    email
+                </a>
+
+                <a
+                    href="https://github.com/SorayaM0"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    github
+                </a>
+
+                <a
+                    href="https://www.linkedin.com/in/sorayamosavi"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    linkedin
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="contact-form-wrapper">
+
+            <form
+                id="contact-form"
+                class="contact-form"
+                action="https://formspree.io/f/xwlebbpy"
+                method="POST"
+            >
+
+                <div class="form-group">
+
+                    <label for="name">name</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Your name"
+                        required
+                    >
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="email">email</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Your email"
+                        required
+                    >
+
+                </div>
+
+                <div class="form-group full-width">
+
+                    <label for="message">message</label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        placeholder="Your message"
+                        required
+                    ></textarea>
+
+                </div>
+
+                <button type="submit" class="send-btn">
+                    send message
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         PAGE NAVIGATION JAVASCRIPT
+    ====================================== -->
+
+    <script>
+
+        const pages = document.querySelectorAll(".page");
+
+        const navigationLinks = document.querySelectorAll(
             "[data-page]"
         );
 
+        function showPage(pageName) {
 
-
-    function showPage(pageName) {
-
-
-        pages.forEach(page => {
-
-            page.classList.remove(
-                "active-page"
-            );
-
-            page.scrollTop = 0;
-
-        });
-
-
-
-        const selectedPage =
-            document.getElementById(
-                pageName
-            );
-
-
-        if (!selectedPage) {
-            return;
-        }
-
-
-        selectedPage.classList.add(
-            "active-page"
-        );
-
-
-
-        document
-            .querySelectorAll(
-                ".sidebar-nav a"
-            )
-            .forEach(link => {
-
-                link.classList.remove(
-                    "active"
-                );
-
+            pages.forEach(page => {
+                page.classList.remove("active-page");
+                page.scrollTop = 0;
             });
 
+            const selectedPage = document.getElementById(pageName);
 
+            if (!selectedPage) {
+                return;
+            }
 
-        const activeNavigation =
-            document.querySelector(
+            selectedPage.classList.add("active-page");
+
+            document
+                .querySelectorAll(".sidebar-nav a")
+                .forEach(link => {
+                    link.classList.remove("active");
+                });
+
+            const activeNavigation = document.querySelector(
                 `.sidebar-nav a[data-page="${pageName}"]`
             );
 
-
-        if (activeNavigation) {
-
-            activeNavigation
-                .classList
-                .add("active");
+            if (activeNavigation) {
+                activeNavigation.classList.add("active");
+            }
 
         }
 
-    }
+        navigationLinks.forEach(link => {
 
-
-
-    navigationLinks.forEach(link => {
-
-
-        link.addEventListener(
-            "click",
-            function(event) {
+            link.addEventListener("click", function(event) {
 
                 event.preventDefault();
 
-
-                const pageName =
-                    this.dataset.page;
-
+                const pageName = this.dataset.page;
 
                 showPage(pageName);
-
 
                 history.replaceState(
                     null,
@@ -1439,67 +1279,21 @@
                     "#" + pageName
                 );
 
-            }
-        );
+            });
 
-    });
+        });
 
-
-
-    const contactButton =
-        document.querySelector(
-            ".page-link"
-        );
-
-
-    if (contactButton) {
-
-        contactButton.addEventListener(
-            "click",
-            function(event) {
-
-                event.preventDefault();
-
-                showPage("contact");
-
-                history.replaceState(
-                    null,
-                    "",
-                    "#contact"
-                );
-
-            }
-        );
-
-    }
-
-
-
-    const startingPage =
-        window.location.hash
+        const startingPage = window.location.hash
             ? window.location.hash.substring(1)
             : "home";
 
+        if (document.getElementById(startingPage)) {
+            showPage(startingPage);
+        } else {
+            showPage("home");
+        }
 
-    if (
-        document.getElementById(
-            startingPage
-        )
-    ) {
-
-        showPage(startingPage);
-
-    }
-
-    else {
-
-        showPage("home");
-
-    }
-
-</script>
-
+    </script>
 
 </body>
-
 </html>
