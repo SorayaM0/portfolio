@@ -1388,3 +1388,47 @@ form .btn {
         gap: 16px;
     }
 }
+/* Circular profile photo */
+
+.hero-top {
+    grid-template-columns: minmax(0, 1fr) 320px;
+    gap: 56px;
+}
+
+.hero-photo {
+    width: 320px;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.hero-photo img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 25%;
+    border: 3px solid #f0dce5;
+}
+
+/* Tablet */
+@media (max-width: 860px) {
+    .hero-top {
+        grid-template-columns: minmax(0, 1fr) 260px;
+        gap: 30px;
+    }
+
+    .hero-photo {
+        width: 260px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .hero-top {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-photo {
+        width: 240px;
+    }
+}
